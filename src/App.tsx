@@ -251,6 +251,19 @@ const App: React.FC = () => {
             <p className="status green">✔ Connected</p>
             <p className="status cyan">Live feed</p>
           </div>
+          {/* NEW CARBON FOOTPRINT CARD */}
+<div className="card">
+  <p className="label">CARBON FOOTPRINT</p>
+  {dashboard ? (
+    <h2 className="value yellow">
+      {((dashboard.solar_generation_W / 1000) * 0.82).toFixed(2)} kg CO₂ saved/hr
+    </h2>
+  ) : (
+    <h2 className="value">--</h2>
+  )}
+  <p className="unit">Based on avg grid factor</p>
+</div>
+
 
           {/* NEW CONTROL BUTTONS */}
           <div className="card">

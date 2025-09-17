@@ -188,3 +188,6 @@
   cursor: pointer;
   font-weight: bold;
 }
+.value.yellow {
+  color: #ffaa33;
+}
