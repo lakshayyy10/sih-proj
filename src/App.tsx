@@ -251,6 +251,16 @@ const App: React.FC = () => {
             <p className="status green">✔ Connected</p>
             <p className="status cyan">Live feed</p>
           </div>
+
+          {/* NEW CONTROL BUTTONS */}
+          <div className="card">
+            <p className="label">EXTRA CONTROLS</p>
+            <div className="control-buttons">
+              <button className="btn-green">Fan</button>
+              <button className="btn-cyan">LED 1</button>
+              <button className="btn-yellow">LED 2</button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -258,4 +268,3 @@ const App: React.FC = () => {
 };
 
 export default App;
-
